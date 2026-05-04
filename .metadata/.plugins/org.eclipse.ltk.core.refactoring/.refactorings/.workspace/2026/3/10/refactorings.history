@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">&#x0A;<refactoring comment="Rename resource &apos;A006_SpringAPI_FK01&apos; to &apos;A006_RestAPI_FK01&apos;" description="Rename resource &apos;A006_SpringAPI_FK01&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/A006_SpringAPI_FK01" name="A006_RestAPI_FK01" stamp="1772435041510" updateReferences="true"/>&#x0A;&#x0A;<refactoring comment="Delete 2 resources" deleteContents="true" description="Delete 2 resources" element1="/A006_RestAPI_FK03" element2="/A006RestAPI_FK02" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="2" stamp="1772759641595"/>
+</session>

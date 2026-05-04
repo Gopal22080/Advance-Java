@@ -1,0 +1,127 @@
+package Projects;
+
+import java.util.Scanner;
+
+//=============Movie Class
+
+class Movie{
+	String name;
+	
+	int normalSeat, premiumSeat, normalPrice, premiumPrice;
+	
+	//Constructor
+	Movie(String name, int ns, int ps, int np, int pp){
+		this.name=name;
+		normalSeat=ns;
+		premiumSeat=ps;
+		normalPrice=np;
+		premiumPrice=pp;
+	}
+	
+}
+
+//=============Booking System Class
+
+class BookingSystem{
+	private String amount;
+	//Method to book Tickit
+	
+	void bookTecket(Movie mv, int type , int qty) {   // Movie[] ki jagah Movie rakha
+		// if User Create Normal Seat
+		if(type==1) {
+			
+			if(qty>mv.normalSeat) {
+				System.out.println("Only "+mv.normalSeat+" Normal Seat Left");
+				return;// Stop the Method
+			}
+			//Reduce the seats
+			mv.normalSeat-=qty;
+			
+			//print Final Bill
+			printBill(mv,"Normal",qty, qty * mv.normalPrice);   // normalPrice use kiya
+		}
+		
+		else if(type == 2) {
+			//checking Seat Availability
+			if(qty>mv.premiumSeat) {
+				System.out.println("Only "+mv.premiumSeat+" Premium Seats left!");
+				return;
+				
+			}
+			
+			//Booking Seats
+			mv.premiumSeat-=qty;
+			
+			//print bill
+			printBill(mv,"Premium", qty, qty * mv.premiumPrice);   // premiumPrice use kiya
+		}
+		//if user Select another number
+		else {
+			System.out.println("Invalid Choice!!");
+		}
+		
+	}
+	//Method to print bill after success full booking
+	 void printBill(Movie mv, String type, int qty, int total) { // parameters correct sequence
+		System.out.println("\n----------Booked-------");
+		System.out.println("Movie :"+mv.name); 
+		System.out.println("Seat  :"+ type); 
+		System.out.println("Qty  :"+qty); 
+		System.out.println("Total :"+ total); // amount ki jagah total
+		System.out.println("Left Normal :"+mv.normalSeat); 
+		System.out.println("Left Premium :"+mv.premiumSeat);
+		System.out.println("------------------------------\n");
+		
+	}
+}
+
+public class MovieBookingSystem {
+
+	public static void main(String[] args) {
+		
+	Scanner sc=new Scanner(System.in);// Scanner to take input from User 
+	
+	Movie[] mv = {
+			new Movie("Pathan", 50, 20, 150, 250),
+			new Movie("Kaki",50,20,150,250),		
+			new Movie("Jawaan",50,20,150,250)
+			
+	};
+	
+	BookingSystem bs = new BookingSystem();//booking Object to manage Booking
+	
+	//Loop to Keep taking User Input
+	while(true) {
+		
+		// Show Movie option
+		System.out.println("1.Pathan\n2.Kalki\n3.Jawaan\n4.Exit");
+		System.out.println("Select Movie");
+		int ch = sc.nextInt();
+		
+		if(ch==4) {	// User want to exit 
+			System.out.println("Thank You!");
+			break;
+		}
+		if(ch<1||ch>3) {// Wrong Movie Number
+			System.out.println("Invalid!");
+			continue; // Go back to Menu
+		}
+		
+		Movie m = mv[ch-1];//for Select movie from Array
+		
+		//Ask for Seat type
+		System.out.println("1.Normal("+m.normalPrice+ ")\n2.Premium("+m.premiumPrice+")");
+		System.out.println("Seat Type:");
+		int type = sc.nextInt();
+
+		// Ask Qty
+		System.out.println("Enter Qty :");
+		int qty = sc.nextInt();
+
+		//call Booking Function
+		bs.bookTecket(m, type, qty);  
+	}
+	
+	}
+
+}

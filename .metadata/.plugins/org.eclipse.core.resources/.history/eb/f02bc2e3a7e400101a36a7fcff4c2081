@@ -1,0 +1,29 @@
+<%@page import="model.student6" %>
+<%@page import="java.util.ArrayList"%>
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<table>
+	<tr>
+	<th>Name</th>
+	<th>Age</th>
+	</tr>
+
+<%
+    ArrayList<student6> al = (ArrayList)request.getAttribute("deta");
+    for(student6 st : al){ %>
+   		<tr>
+   		<td><%=st.getName() %></td>
+   		</tr>
+   	 	
+   <%}
+   %>
+</table>
+</body>
+</html>

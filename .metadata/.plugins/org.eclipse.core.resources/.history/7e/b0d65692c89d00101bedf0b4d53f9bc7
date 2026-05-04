@@ -1,0 +1,19 @@
+package OOPS;
+
+class Demo {
+	static int count = 0; // Static variable
+
+	static void showMessage() { // Static method
+		System.out.println("Hello, I am static method");
+	}
+}
+
+public class Test{
+	public static void main(String[] args) {
+		// Static variable direct class naam thi call thase
+		System.out.println(Demo.count);
+
+		// Static method bhi direct call thase
+		Demo.showMessage();
+	}
+}

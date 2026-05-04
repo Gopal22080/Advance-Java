@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;A00E-Com&apos; to &apos;A000_E-Com&apos;" description="Rename resource &apos;A00E-Com&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/A00E-Com" name="A000_E-Com" stamp="1773141668164" updateReferences="true"/>
+</session>

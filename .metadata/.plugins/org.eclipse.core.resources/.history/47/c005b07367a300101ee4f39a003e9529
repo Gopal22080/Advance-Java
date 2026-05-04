@@ -1,0 +1,80 @@
+package OOPS;
+
+interface Shape {
+	double PI = 3.14;
+
+	public void area();
+}
+
+class Circle implements Shape {
+	double r;
+
+	public Circle(double r) {
+		super();
+		this.r = r;
+	}
+
+	@Override
+	public void area() {
+		// TODO Auto-generated method stub
+		double area = PI*r*r ;
+		System.out.println("Area of circle is " + area);
+	}
+}
+
+class Triangle implements Shape{
+	double base;
+	double hight;
+	
+	
+	public Triangle(double base, double hight) {
+		super();
+		this.base = base;
+		this.hight = hight;
+	}
+
+
+	@Override
+	public void area() {
+		// TODO Auto-generated method stub
+		double area=0.5*base*hight;
+		System.out.println("Area of Triangle is: "+area);
+	}
+	
+}
+	
+	class Square implements Shape{
+		double length;
+
+		public Square(double length) {
+			super();
+			this.length = length;
+		}
+		public Square() {
+			// TODO Auto-generated constructor stub
+			
+			double area = length*length;
+			System.out.println("Area of Square is: "+area);
+		}
+		@Override
+		public void area() {
+			// TODO Auto-generated method stub
+			double area= length*length;
+		}
+	}
+
+public class AreaFinder {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Shape c = new Circle(2);
+		c.area();
+		
+		Shape s = new Triangle(5,5);
+		s.area();
+		
+		Shape a = new Square(5);
+		a.area();
+	}
+
+}

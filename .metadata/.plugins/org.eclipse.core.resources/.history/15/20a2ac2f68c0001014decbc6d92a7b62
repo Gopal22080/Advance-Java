@@ -1,0 +1,23 @@
+package collection;
+
+public class O09_Student {
+
+	int id;
+	String name;
+	String email;
+	
+	public  O09_Student(int id, String name, String email) {
+		super();
+		this.id = id;
+		this.name = name;
+		this.email = email;
+	}
+	public void display() {
+		System.out.println(id+ " "+name+" "+email);
+	}
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		System.out.println();
+	}
+
+}

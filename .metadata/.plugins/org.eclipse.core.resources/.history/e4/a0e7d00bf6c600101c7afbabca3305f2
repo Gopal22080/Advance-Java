@@ -1,0 +1,73 @@
+package Projects;
+
+	//==================Movie Class======================
+
+	class Movie{
+		String name;
+		int normalSeat;
+		int premiumSeat;
+		int normalPrice;
+		int premiumPrice;
+		
+		Movie(String name, int normalSeat, int premiumSeat, int normalPrice, int premiumPrice){
+			//this
+			this.name=name;
+			this.normalSeat=normalSeat;
+			this.premiumSeat=premiumSeat;
+			this.normalPrice=normalPrice;
+			this.premiumPrice=premiumPrice;
+		}
+	}
+	
+	//==================Booking Class===================
+	
+	class bookingSystem{
+		void bookTickit(Movie movie, int type, int seats) {
+			//if=else seat type check Karva mate
+			if(type==1) {
+				if(seats>movie.normalSeat) {
+					System.out.println("Only"+movie.normalSeat+"normal seats left!!");
+					return;
+					
+				}
+				movie.normalSeat-=seats;
+				int bill=seats*movie.normalPrice;
+				
+				printBill(movie,"Normal",seats,bill);
+				
+			
+			else if(type==2) { 
+				if(seats>movie.premiumSeat) {
+				System.out.println("Only"+movie.premiumSeat+"premium seats left!!");
+				return;
+			}
+				
+			movie.premiumSeat-=seats;
+			int bill=seats*movie.premiumSeat;
+			
+			printBill(movie, "Premium",seats,bill);
+			
+			}
+				
+			else {
+				System.out.println("Invalid Seat Type.......");
+			}
+		}
+
+		 void printBill(Movie movie, String type, int seats, int bill) {
+			// TODO Auto-generated method stub
+		
+			 System.out.println("===Ticket Book SuccessFully!=======");
+			 System.out.println("Movie 		:"+movie.name);
+			 System.out.println("Seat Type	:"+type);
+		}
+
+		
+	}
+	
+public class MovieTicketBookingSystem {
+
+	public static void main(String[] args) {
+		
+	}
+}

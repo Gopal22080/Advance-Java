@@ -1,0 +1,19 @@
+package OOPsPracticeSite;
+
+public class O01Class {
+	public static class Student{// Creating A newDeta Type
+		String name;
+		int RollNo;
+		double Parcent;
+	}
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Student x = new Student();
+		x.name="Gopal";
+		x.RollNo=21;
+		x.Parcent=25.5;
+		
+		System.out.println(x.name);
+	}
+
+}

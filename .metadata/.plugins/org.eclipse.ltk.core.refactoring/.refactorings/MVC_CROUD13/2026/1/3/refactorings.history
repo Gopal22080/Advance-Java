@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;controller.RegServlet3&apos; to &apos;RegServlet13&apos;&#x0D;&#x0A;- Original project: &apos;MVC_CROUD13&apos;&#x0D;&#x0A;- Original element: &apos;controller.RegServlet3&apos;&#x0D;&#x0A;- Renamed element: &apos;controller.RegServlet13&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;RegServlet3&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src\/main\/java&lt;controller{RegServlet3.java[RegServlet3" matchStrategy="1" name="RegServlet13" qualified="false" references="true" similarDeclarations="false" stamp="1768280593890" textual="false" version="1.0"/>
+</session>

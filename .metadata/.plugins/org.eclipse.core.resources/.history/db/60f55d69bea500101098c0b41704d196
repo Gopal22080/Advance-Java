@@ -1,0 +1,20 @@
+package ObjactClass;
+
+class A{
+	
+	int id=10;
+	public String toString() {
+		return "Hellow"+id;
+		
+	}
+}
+public class impClass {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		A a = new A();
+		System.out.println(a);
+	}
+
+}

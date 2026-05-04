@@ -1,0 +1,35 @@
+package O6_ObjectOrientedProgramming;
+
+// Parent class
+class Vehicle {
+    void start() {
+        System.out.println("Vehicle is starting");
+    }
+}
+
+// Child class (inherits Vehicle)
+class Bike extends Vehicle {
+    void run() {
+        System.out.println("Bike is running");
+    }
+}
+// Grandchild class (inherits Bike)
+class SportsBike extends Bike {
+    void speed() {
+        System.out.println("Sports bike has high speed");
+    }
+}
+	
+
+public class MultilevelInheritence {
+	    public static void main(String[] args) {
+
+	        SportsBike sb = new SportsBike();
+
+	        sb.start();   // from Vehicle
+	        sb.run();     // from Bike
+	        sb.speed();   // from SportsBike
+	    }
+	}
+
+	

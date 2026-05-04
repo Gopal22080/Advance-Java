@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Move element &apos;Advance Java&apos; to &apos;Gopal/src&apos;&#x0D;&#x0A;- Original project: &apos;JDBC&apos;&#x0D;&#x0A;- Destination element: &apos;Gopal/src&apos;&#x0D;&#x0A;- Original element: &apos;Advance Java&apos;&#x0D;&#x0A;- Update references to refactored element" description="Move folder" destination="=Gopal/src" element1="Advance Java" files="0" flags="589830" folders="1" id="org.eclipse.jdt.ui.move" policy="org.eclipse.jdt.ui.moveResources" qualified="false" references="true" stamp="1765439589999" units="0" version="1.0"/>
+</session>

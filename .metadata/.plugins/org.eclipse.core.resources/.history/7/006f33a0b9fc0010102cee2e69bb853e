@@ -1,0 +1,18 @@
+package model;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Table;
+
+@Entity
+@Table(name="Student01")
+public class Student01 {
+
+	
+	int id;
+	String name;
+	String email;
+	
+	
+	
+	
+}

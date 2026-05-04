@@ -1,0 +1,57 @@
+package OOPsPracticeSite;
+import java.util.Scanner;
+public class  O01Class {
+	  class Student{// Creating A newDeta Type
+		String name;
+		int RollNo;
+		double Parcent;
+	}
+	 class Car{
+		String  Cname;
+		String Discuss;
+		int Cprice;
+		
+	}
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+//		Scanner sc = new Scanner(System.in);
+//		int y= sc.nextInt();
+		
+		
+		
+		Car c1= new Car();
+		c1.Cname="Rahul";
+		c1.Discuss="java is best......";
+		c1.Cprice=25000;
+		
+		//Declaration.........
+		Student x = new Student();  //Student Class na X object..........
+		x.name="Gopal";
+		x.RollNo=21;
+		x.Parcent=25.5;
+		
+		//Student -Deta type che.
+		
+		Student y = new Student(); //Student Class na Y object........
+		y.name="Krunal";
+		y.RollNo=22;
+		y.Parcent=26.5;
+		
+		
+		
+		
+		System.out.println("***********First Student*********");
+		System.out.println(x.name);
+		System.out.println(x.Parcent);
+		System.out.println(x.RollNo);
+		System.out.println("************Second Student**************");
+		System.out.println(y.name);
+		System.out.println(y.Parcent);
+		System.out.println(y.RollNo);
+		
+		
+		System.out.println("*************");
+	}
+
+}

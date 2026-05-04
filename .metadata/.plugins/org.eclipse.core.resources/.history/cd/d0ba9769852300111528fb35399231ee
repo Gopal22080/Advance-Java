@@ -1,0 +1,15 @@
+package com.example.demo.controller;
+
+import org.springframework.stereotype.Controller;
+
+import net.bytebuddy.asm.Advice.Return;
+
+@Controller
+public class HomeController {
+
+	
+	public String index() {
+		return "index";
+	}
+	
+}

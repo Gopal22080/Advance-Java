@@ -1,0 +1,34 @@
+package File_IO;
+
+import java.io.FileNotFoundException;
+import java.io.FileOutputStream;
+import java.io.IOException;
+
+public class filePractice {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+		
+		// catch lavavaa mate try ne cut karii[FileOutputStream] 
+		//aa ma jee error aave ena par click kari ne ena ma [Sourrended with Try]par click kari ne
+		//try and catch paccho aavi jase
+				try {
+					FileOutputStream f = new FileOutputStream("D:\\Tops Assignmemt\\practice.txt");
+					String f1="Hey Gopal";
+					byte a[]= f1.getBytes();
+					f.write(a);
+					
+				} catch (IOException e) {
+					// TODO Auto-generated catch block
+					e.printStackTrace();
+				}
+		
+			
+			
+					
+	
+
+	}
+
+}

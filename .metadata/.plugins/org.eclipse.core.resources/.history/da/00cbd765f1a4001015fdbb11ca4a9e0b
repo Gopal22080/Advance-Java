@@ -1,0 +1,28 @@
+package String;
+
+public class StringBufferBuilder {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+//sysn-Slow
+		double startTime = System.currentTimeMillis();
+		StringBuffer sb= new StringBuffer("Hellow");
+		for (int i = 0; i < args.length; i++) {
+			sb.append("Paython");
+			
+		}
+		
+		double endTime = System.currentTimeMillis();
+//sysn-Fast
+		double startTime1 = System.currentTimeMillis();
+		StringBuilder sb1 = new StringBuilder("Hellow");
+		for (int i = 0; i < args.length; i++) {
+			sb1.append("Paython")
+		}
+		double endTime1=System.currentTimeMillis();
+		
+		System.out.println("Time Taken by buffer:"+(endTime-startTime));
+		System.out.println("Time Taken by builder:"+(endTime1-startTime1));
+	}
+
+}

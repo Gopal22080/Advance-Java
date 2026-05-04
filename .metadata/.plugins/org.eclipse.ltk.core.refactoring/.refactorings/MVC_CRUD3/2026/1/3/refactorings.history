@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;MVC_CRUD3/src/main/webapp/diaplay.jsp&apos; to &apos;display.jsp&apos;" description="Rename resource &apos;diaplay.jsp&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/webapp/diaplay.jsp" name="display.jsp" stamp="1768457374570" updateReferences="true"/>
+</session>

@@ -1,0 +1,20 @@
+package model;
+
+import jakarta.persistence.Column;
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import jakarta.persistence.Table;
+@Entity
+@Table (name="student")
+public class Student {
+
+	@Id
+	@Column(name="id")
+	int id;
+	
+	@Column(name="name")
+	String name;
+	
+	@Column(name="email")
+	String email;
+}

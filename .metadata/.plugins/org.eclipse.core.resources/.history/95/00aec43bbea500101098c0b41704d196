@@ -1,0 +1,10 @@
+package ObjactClass;
+
+public class impClass {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

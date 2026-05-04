@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename compilation unit &apos;String.String.java&apos; to &apos;Basic.java&apos;&#x0D;&#x0A;- Original project: &apos;Gopal&apos;&#x0D;&#x0A;- Original element: &apos;String.String.java&apos;&#x0D;&#x0A;- Renamed element: &apos;String.Basic.java&apos;" description="Rename compilation unit &apos;String.java&apos;" flags="2" id="org.eclipse.jdt.ui.rename.compilationunit" input="/src&lt;String{String.java" name="Basic.java" references="false" stamp="1759997099358" version="1.0"/>
+</session>

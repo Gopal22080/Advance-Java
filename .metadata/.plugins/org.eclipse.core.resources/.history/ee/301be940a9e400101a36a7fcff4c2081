@@ -1,0 +1,40 @@
+<%@page import="model.student6" %>
+<%@page import="java.util.ArrayList"%>
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+
+<div class="containar">
+ 	<div class="row">
+ 		<div class="col-8 mx-auto mt-5 p-3 card">
+ 		<h2>Student Detail</h2>
+	<table class="table">
+	<tr>
+	<th>Name</th>
+	<th>Age</th>
+	</tr>
+
+<%
+    ArrayList<student6> al = (ArrayList)request.getAttribute("deta");
+    for(student6 st : al){ %>
+   		<tr>
+   		<td><%=st.getName() %></td>
+   		<td><%=st.getAge() %></td>
+   		</tr>
+   	 	
+   <%}
+   %>
+   
+</table>
+</div>
+</div>
+</div>
+
+</body>
+</html>

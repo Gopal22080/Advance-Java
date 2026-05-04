@@ -1,0 +1,60 @@
+package Projects;
+	
+class Movie{
+	String name;
+	int normalSeats;
+	int PreminumSeats;
+	int normalPrice;
+	int PreminumPrice;
+	
+	Movie(String name, int normalSeats, int PreminumSeats, int normalPrice, int PreminumPrice ){
+		
+		this.name=name;
+		this.normalSeats=normalSeats;
+		this.PreminumSeats=PreminumSeats;
+		this.normalPrice=normalPrice;
+		this.PreminumPrice=PreminumPrice;
+		
+	}
+}
+	class BookingSystem{
+		private static final int PreminumPrice = 0;
+
+		void printBill(Movie movie, String string, int type, int seats) {
+			if(type == 1) { // normal seats mate
+				if(seats>movie.normalSeats) {
+					System.out.println("Only"+ movie.normalSeats+"normal seats lefts!");
+					return;
+				}
+				movie.normalSeats-=seats;
+				int bill = seats*movie.normalPrice;
+				printBill(movie, "Normal", seats, bill);
+				
+		}
+			else if(type == 2) { //premium seats
+				if(seats>movie.PreminumSeats) {
+					System.out.println("Only"+movie.PreminumSeats+"Preminum Seats leafts!!");
+					return;
+				}
+				movie.PreminumSeats-=seats;
+				int bill = seats*PreminumPrice;
+				printBill(movie, "Preminum", seats, bill);
+			}
+		
+	}
+		void printBill1(Movie movie, String type, int seats, int amount) {
+			
+			System.out.println("----- TICKET BOOKED SUCCESSFULLY -----");
+			
+		}
+	
+public class MovieTickitSystem {
+
+	
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}
+}

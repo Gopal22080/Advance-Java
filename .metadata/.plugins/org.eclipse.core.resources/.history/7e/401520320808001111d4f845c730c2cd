@@ -1,0 +1,53 @@
+package com.example.demo.serviceImpl;
+
+import java.util.List;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import com.example.demo.model.StudentModel;
+import com.example.demo.service.Student;
+import com.example.demo.service.StudentService;
+
+import serviceImpl.StudentRepo;
+
+@Service
+public class ServiceIMPL implements StudentService {
+
+	@Autowired
+	StudentRepo repo;
+	
+	@Override
+	public StudentModel create(StudentModel st) {
+		// TODO Auto-generated method stub
+		return repo.save(st);
+	}
+
+	@Override
+	public List<StudentModel> read() {
+		// TODO Auto-generated method stub
+		return repo.findAll();
+	}
+
+	@Override
+	public StudentModel retrive(int id) {
+		// TODO Auto-generated method stub
+		return repo.findById(id).orElseThrow();
+	}
+
+	@Override
+	public Student update(Student st, int id) {
+		// TODO Auto-generated method stub
+		Student std=repo.findById(id).orElseThrow();
+		std.setName(st.getName());
+		std.setEmail(st.getEmail());
+		return repo.save(std);
+		}
+
+	@Override
+	public void destroy(int id) {
+		// TODO Auto-generated method stub
+		
+	}
+
+}

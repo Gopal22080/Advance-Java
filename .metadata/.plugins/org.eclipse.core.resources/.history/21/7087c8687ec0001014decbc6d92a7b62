@@ -1,0 +1,30 @@
+package collection;
+
+public class ProductCollection {
+
+		int id;
+		String pname;
+		int price;
+		int quentity;
+		
+		public ProductCollection(int id, String name, int price, int quenrtity) {
+			super();
+			this.id = id;
+			this.pname= pname;
+			this.price = price;
+			this.quentity = quentity;
+			
+		}
+		public void display() {
+			System.out.println(id+" "+pname+" "+price+" "+quentity+" " );
+		}
+		@Override
+		public String toString() {
+			return "ProductCollection [id=" + id + ", pname=" + pname + ", price=" + price + ", quentity=" + quentity
+					+ "]";
+		}
+		
+		
+		
+	
+}

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">&#x0A;<refactoring comment="Rename resource &apos;A002SpringMVC2&apos; to &apos;A002SpringMVC02&apos;" description="Rename resource &apos;A002SpringMVC2&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/A002SpringMVC2" name="A002SpringMVC02" stamp="1771230120951" updateReferences="true"/>&#x0A;<refactoring comment="Rename resource &apos;A002Spring03&apos; to &apos;A002SpringMVC03&apos;" description="Rename resource &apos;A002Spring03&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/A002Spring03" name="A002SpringMVC03" stamp="1771241956340" updateReferences="true"/>
+</session>

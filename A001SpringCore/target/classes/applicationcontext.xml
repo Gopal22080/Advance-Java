@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       
+       http://www.springframework.org/schema/beans
+       http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Beans go here -->
+<!-- 1-Setup karne k liye sabse pahele class ka bin yaha bna  -->
+
+	<bean class="com.Student" name ="std" autowire="byType">
+	<!-- 2- iske andar property assign karne k liye main class me ja -->
+	<property name="id" value="1"></property>
+	<property name="name" value="Gopal"></property>
+	<property name="email" value="gopal@gmail.com"></property>
+	
+	<property name="subject">
+	<list>
+	<value>Java</value>
+	<value>Paython</value>
+	<value>SQL</value>
+	<value>HTML</value>
+	</list>
+	</property>
+	
+	<property name="lang">
+	<set>
+	<value>Hindi</value>
+	<value>Gujarati</value>
+	<value>Marathi</value>
+	<value>English</value>
+	</set>
+	</property>
+	
+	
+<!-- 	<property name="address" ref="adr"></property>  -->	
+ <property name="contact" ref="con"></property>
+ <property name="marks">
+ <list>
+ <ref bean="m1"/>
+ <ref bean="m2"/>
+ <ref bean="m3"/>
+ </list>
+ 
+ </property>
+	</bean>
+
+	<bean class="com.Address" name="address">
+	<property name="city" value="Surat"></property>
+	<property name="state" value="Gujarat"></property>
+	<property name="country" value="India"></property>	
+	</bean>
+		
+		<bean class="com.Contact" name="con">
+		<property name="personal" value="111111111"></property>
+		<property name="family" value="2222222222"></property>
+		</bean>
+		
+		<bean class="com.Marks" name="m1">
+		<property name="Language" value="Java"></property>
+		<property name="marks" value="25"></property>
+		</bean>
+	
+	
+		<bean class="com.Marks" name="m2">
+		<property name="Language" value="Paython"></property>
+		<property name="marks" value="30"></property>
+		</bean>
+	
+		
+		<bean class="com.Marks" name="m3">
+		<property name="Language" value="SQL"></property>
+		<property name="marks" value="28"></property>
+		</bean>
+</beans>
+

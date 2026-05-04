@@ -1,0 +1,24 @@
+package collection;
+
+import java.util.ArrayList;
+import java.util.Iterator;
+
+public class Product2Collection {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		ArrayList<ProductCollection> al = new ArrayList<ProductCollection>();
+		al.add(new ProductCollection(1,"Pen", 10, 20));
+		al.add(new ProductCollection(2, "Color", 5, 50));
+		al.add(new ProductCollection(3, "Bag", 1, 100));
+		
+		Iterator<ProductCollection> itr = al.iterator();
+		while (itr.hasNext()) {
+		//	ProductCollection productCollection = (ProductCollection) itr.next();
+			
+			System.out.println(itr.next());
+			
+		}
+	}
+
+}

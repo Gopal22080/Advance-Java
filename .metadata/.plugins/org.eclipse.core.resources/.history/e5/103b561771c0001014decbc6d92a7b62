@@ -1,0 +1,25 @@
+package collection;
+
+import java.util.ArrayList;
+import java.util.Iterator;
+
+public class O010_StudentClass {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		ArrayList<O09_Student> al = new ArrayList<O09_Student>();
+		al.add(new O09_Student(10,"Gopal", "gopal@gmail.com"));
+		al.add(new O09_Student(20, "Om", "om@gmail.com"));
+		al.add(new O09_Student(12, "Darshan", "darshan@gmail.com"));
+		
+		Iterator<O09_Student> itr = al.iterator();
+		while (itr.hasNext()) {
+		//	O09_Student o09_Student = (O09_Student) itr.next();
+			
+			
+			System.out.println(itr.next());
+		}
+	
+	}
+
+}

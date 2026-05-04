@@ -1,0 +1,23 @@
+package OOPS;
+
+class demo{
+	static int count = 0; // Static variable
+
+	static void showMessage() { // Static method
+		System.out.println("Hello, I am static method");
+	}
+}
+
+public class pra_sta_1 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		System.out.println(demo.count);
+
+		// Static method bhi direct call thase
+		demo.showMessage();
+
+
+	}
+
+}

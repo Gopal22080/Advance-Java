@@ -1,0 +1,26 @@
+package collection;
+
+import java.util.ArrayList;
+
+public class O01_ArrayListDemo {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		ArrayList<String> al  = new ArrayList<String>();
+		al.add("Java");
+		al.add("PHP");
+		al.add("Android");
+		al.add("SQL");
+		al.add("Java");
+		al.add(null);
+		al.add(1,"Oracle");
+		
+		
+		
+		for (String s : al) {
+		System.out.println(s);	
+		}
+
+	}
+
+}

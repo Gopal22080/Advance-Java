@@ -1,0 +1,22 @@
+package OOPS;
+
+class P {
+	P(){
+		System.out.println("P is running const.......");
+	}
+}
+class Q extends P {
+	Q(){
+		System.out.println("Q is running const........");
+	}
+	Q(int i){
+		this();
+		System.out.println(i);
+	}
+}
+
+
+
+public class ConstructorChanging {
+
+}

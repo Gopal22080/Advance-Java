@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Beans go here -->
+
+
+<bean class="model.Student" name ="std">
+<property name="id" value="1"></property>
+<property name="name" value="Darshan"></property>
+<property name="email" value="darshan@gmail.com"></property>
+
+<property name="subject">
+<list>
+<value>Maths</value>
+<value>Science</value>
+<value>History</value>
+</list>
+</property>
+
+<property name="lang">
+<set>
+<value>Hindi</value>
+<value>English</value>
+<value>Gujarati</value>
+
+</set>
+</property>
+
+</bean>
+</beans>
+
+

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;controller.delete&apos; to &apos;deleteController&apos;&#x0D;&#x0A;- Original project: &apos;MVC_CRUD5&apos;&#x0D;&#x0A;- Original element: &apos;controller.delete&apos;&#x0D;&#x0A;- Renamed element: &apos;controller.deleteController&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;delete&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src\/main\/java&lt;controller{delete.java[delete" matchStrategy="1" name="deleteController" qualified="false" references="true" similarDeclarations="false" stamp="1768464175909" textual="false" version="1.0"/>
+</session>

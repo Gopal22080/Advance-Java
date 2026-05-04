@@ -1,0 +1,27 @@
+package OOPS;
+
+class Student{
+	int id;
+	String name;
+Student(int id, String name){
+	this.id=id;
+	this.name=name;
+}
+
+public void display() {
+	System.out.println(id+" "+name);
+	}
+}
+
+public class Constructor {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Student st =new Student(1,"gopal");
+		st.display();
+		
+		Student st1 =new Student(2,"om");
+		st1.display();
+	}
+
+}

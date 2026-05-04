@@ -1,0 +1,47 @@
+package collection;
+
+
+public class O09_Student implements Comparable<O09_Student>{ //Add Unimpliment Method add karva matee {2}=Override lav va mate
+
+	int id;
+	String name;
+	String email;
+	
+	public  O09_Student(int id, String name, String email) {
+		super();
+		this.id = id;
+		this.name = name;
+		this.email = email;
+	}
+	public void display() {
+		System.out.println(id+ " "+name+" "+email);
+	}
+	@Override
+	public String toString() {
+		return "O09_Student [id=" + id + ", name=" + name + ", email=" + email + "]";
+	}
+	@Override
+	public int compareTo(O09_Student o) {
+
+		int currentId = o.id;
+		int newId = this.id;
+		int i=0;
+		
+		if(newId>currentId) {
+			
+			i= -1;
+			
+		}
+		
+		else if(newId<currentId) {
+			i=1;
+		}
+		else {
+			i=0;
+		}
+		return i;
+	}
+	
+	
+
+}

@@ -1,0 +1,37 @@
+<!DOCTYPE web-app PUBLIC
+ "-//Sun Microsystems, Inc.//DTD Web Application 2.3//EN"
+ "http://java.sun.com/dtd/web-app_2_3.dtd" >
+<!-- Ye DOCTYPE batata hai ki ye ek Java Web Application hai 
+     aur Web Application ka structure Web-App 2.3 DTD follow karega -->
+
+<web-app>
+
+<display-name>Archetypetype Created Web Application</display-name>
+<!-- display-name application ka logical naam hota hai 
+     jo server ya IDE me dikhai deta hai -->
+
+<servlet>
+    <servlet-name>spring</servlet-name>
+    <!-- servlet-name ek logical naam hota hai 
+         jisse hum servlet ko mapping me refer karte hain -->
+
+    <servlet-class>org.springframework.web.servlet.DispatcherServlet</servlet-class>
+    <!-- DispatcherServlet Spring Framework ka core/front controller hai
+         jo saari incoming HTTP requests ko receive karta hai
+         aur unhe appropriate controller tak forward karta hai -->
+</servlet>
+
+<!-- Yahan hum batate hain ki kaunsa URL kis servlet ko call karega -->
+
+<servlet-mapping>
+    <servlet-name>spring</servlet-name>
+    <!-- Ye servlet-name upar defined servlet se match hona chahiye -->
+
+    <url-pattern>/</url-pattern>
+    <!-- "/" ka matlab hai:
+         application par aane wali har request
+         sabse pehle DispatcherServlet ke paas jayegi -->
+</servlet-mapping>
+
+
+</web-app>

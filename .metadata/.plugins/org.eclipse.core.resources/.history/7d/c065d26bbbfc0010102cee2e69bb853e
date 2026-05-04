@@ -1,0 +1,13 @@
+package model;
+
+public class addStudent {
+public static void main(String[] args) {
+	
+	Student01 st = new Student01();
+	
+	st.setName("Om");
+	st.setEmail("om@gmail.com");
+	
+}
+	
+}

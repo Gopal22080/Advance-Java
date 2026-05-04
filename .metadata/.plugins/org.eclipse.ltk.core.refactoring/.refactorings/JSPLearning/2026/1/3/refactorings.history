@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring accessors="true" comment="Delete 6 elements from project &apos;JSPLearning&apos;&#x0D;&#x0A;- Original project: &apos;JSPLearning&apos;&#x0D;&#x0A;- Original elements:&#x0D;&#x0A;     about.jsp&#x0D;&#x0A;     contect.jsp&#x0D;&#x0A;     error.jsp&#x0D;&#x0A;     header.jsp&#x0D;&#x0A;     home.jsp&#x0D;&#x0A;     index.jsp" description="Delete elements" element1="src/main/webapp/index.jsp" element2="src/main/webapp/about.jsp" element3="src/main/webapp/contect.jsp" element4="src/main/webapp/error.jsp" element5="src/main/webapp/header.jsp" element6="src/main/webapp/home.jsp" elements="0" flags="589830" id="org.eclipse.jdt.ui.delete" resources="6" stamp="1768124888712" subPackages="false" version="1.0"/>
+</session>
